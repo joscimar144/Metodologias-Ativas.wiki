@@ -1,4 +1,4 @@
-
+![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=2ahUKEwiWw_niraPmAhVVK7kGHWBTBN0QjRx6BAgBEAQ&url=https%3A%2F%2Fistoe.com.br%2Fescola-dos-bilionarios%2F&psig=AOvVaw3nZ7Dp4AaVSdTpmwwMeXat&ust=1575801907229592)
 
 2.1.	Escolas de Elites – para a classe AA
 
